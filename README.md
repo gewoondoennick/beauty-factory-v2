@@ -1,0 +1,1 @@
+# beauty-factory-v2
